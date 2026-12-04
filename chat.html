@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Chat – OpenX GNU/Linux</title>
 <meta name="description" content="Join the OpenX GNU/Linux live chat room.">
 <link rel="icon" href="logo.png">
@@ -23,14 +23,31 @@
   </div>
 </header>
 <main>
-  <div class="wrap">
-    <h1 class="page">Chat</h1>
     <p>Talk with other OpenX users in the live chat room.</p>
-<script src="https://minnit.chat/js/embed.js?c=1793238146" defer></script><span style="display: none;" class="minnit-chat-sembed" data-chatname="https://organizations.minnit.chat/626471418832418/c/Main?embed" data-style="width:1000px;height:500px;" data-version="1.56">Chat</span><p class="powered-by-minnit"><a href="https://minnit.chat" target="_blank">Free embeddable chatroom powered by Minnit Chat</a></p>
+<script src="https://minnit.chat/js/chatsdk.js?c=1772345196" defer></script>
+
+<script src="https://minnit.chat/js/embed.js?c=1793238146" defer></script><span style="display: none;" class="minnit-chat-sembed" data-iframeid="chat" data-chatname="https://organizations.minnit.chat/626471418832418/c/Main?embed&sdk&sdkversion=1.1" data-style="width:90%; height:500px; max-height:90vh;" data-version="1.56">Chat</span><p class="powered-by-minnit"><a href="https://minnit.chat" target="_blank">Get your own free chatroom with Minnit Chat</a></p>
+
+<script>
+let minnit;
+
+document.addEventListener("DOMContentLoaded", function(event) {
+   minnit = new MinnitChat({"iframe": document.getElementById("chat")});
+
+   minnit.connect();
+
+   minnit.on("messageHistory", function(data) {
+       console.log("received new message history:", data);
+   });
+
+   minnit.on("message", function(data) {
+       console.log("received message:", data);
+   });
+});
+</script>
   </div>
 </main>
 <footer>
-  <div class="wrap">
     <span>© 2026 OpenX GNU/Linux</span>
     <a href="https://github.com/pax-c-cpp/OpenX-OS" rel="noopener">GitHub</a>
   </div>
