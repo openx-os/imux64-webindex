@@ -11,7 +11,6 @@
 <body>
 <header>
   <div class="wrap">
-    <!-- ✅ الشعار: احفظ الصورة باسم logo.png في نفس المجلد. الحجم يتغير من style.css (.brand img) -->
     <a class="brand" href="home.html"><img src="logo.png" alt="" width="28" height="28" onerror="this.style.display='none'"><span>OpenX GNU/Linux</span></a>
     <nav class="tabs" aria-label="Main">
       <a href="home.html">Home</a>
@@ -28,25 +27,26 @@
     <h1 class="page">About</h1>
     <p>OpenX is an independent Linux operating system project focused on simplicity, efficiency, privacy and user control.</p>
     <p>It brings selected upstream components together into one system with its own configuration, integration and project direction. The goal is a system that stays understandable, lightweight and practical.</p>
-
-    <h2>System foundation</h2>
+<h2>System foundation</h2>
     <div class="tablewrap">
       <table>
         <thead><tr><th>Component</th><th>Current choice</th></tr></thead>
         <tbody>
-          <tr><td>Base root filesystem</td><td>Alpine Mini RootFS</td></tr>
-          <tr><td>Kernel</td><td>Alpine Linux <code>linux-stable</code> package</td></tr>
-          <tr><td>C library</td><td>musl</td></tr>
-          <tr><td>Basic utilities</td><td>BusyBox</td></tr>
-          <tr><td>Init and service manager</td><td>OpenRC</td></tr>
-          <tr><td>Package manager</td><td>Alpine <code>apk</code></td></tr>
-          <tr><td>Display server</td><td>Xorg (X11)</td></tr>
-          <tr><td>Window manager</td><td>IceWM</td></tr>
-          <tr><td>Display manager</td><td>LXDM</td></tr>
-          <tr><td>Web browser</td><td>badwolf</td></tr>
+          <tr><td>Base root filesystem</td><td> indie openx rootfs </td></tr>
+          <tr><td>Kernel</td><td> linux 6.18.65 </td></tr>
+          <tr><td>C library</td><td> Gnu Libc</td></tr>
+          <tr><td>Basic utilities</td><td> Gnu Coreutlis </td></tr>
+          <tr><td>Init and service manager</td><td> Runit </td></tr>
+          <tr><td>Package manager</td><td> Void XBPS </td></tr>
+          <tr><td>Display server</td><td> Xorg (X11) </td></tr>
+          <tr><td>Desktop</td><td> LXQt </td></tr>
+          <tr><td>Displaym anager</td><td> LightDM </td></tr>
+          <tr><td>Web browser</td><td> FireFox-ESR </td></tr>
+          <tr><td>Shell</td><td> Bash </td></tr>
+          <tr><td>Filesystem</td><td> EROFS </td></tr>
         </tbody>
       </table>
-    </div>
+    </div> 
     <p>OpenX uses existing upstream software. It does not claim to have a separately developed kernel.</p>
 
     <h2>Principles</h2>
